@@ -443,6 +443,18 @@ canvas:not(#ribbon-canvas),
   -ms-animation: donate_effcet 0.3s 0.1s ease both;
   animation: donate_effcet 0.3s 0.1s ease both;
 }
+@media (max-width: 768px) {
+  图片所在容器的类或 ID {
+    width: 100%;
+    height: auto;
+  }
+}
+@media (min-width: 1200px) {
+  图片所在容器的类或 ID {
+    width: 800px; /* 假设合适宽度 */
+    height: auto;
+  }
+}
 @-moz-keyframes scroll-down-effect {
   0% {
     opacity: 0.4;
@@ -2225,7 +2237,7 @@ figure.highlight pre .javascript .function {
 #recent-posts .recent-post-item {
   position: relative;
   overflow: hidden;
-  margin-bottom: 20px;
+  margin-bottom: 22px;
   display: -webkit-box;
   display: -moz-box;
   display: -webkit-flex;
@@ -2244,7 +2256,7 @@ figure.highlight pre .javascript .function {
   -ms-flex-align: center;
   -webkit-align-items: center;
   align-items: center;
-  height: 16.8em;
+  height: 20em;
 }
 @media screen and (max-width: 768px) {
   #recent-posts .recent-post-item {
@@ -4664,7 +4676,7 @@ figure.highlight pre .javascript .function {
   position: fixed;
   top: 0;
   left: 0;
-  z-index: 9999;
+  z-index: hex o-config('fireworks.zIndex');
   pointer-events: none;
 }
 .medium-zoom-image--opened {
